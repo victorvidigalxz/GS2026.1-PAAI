@@ -65,6 +65,6 @@ O sistema gera dados simulados de uma missão espacial, incluindo temperatura, n
 
 ## Vídeo de Demonstração
 
-[Assistir ao Vídeo](COLE_AQUI_O_LINK_DO_VIDEO)
+[Assistir ao Vídeo](https://youtu.be/Kn06Woo6KOY)
 
 ---
